@@ -1,0 +1,14 @@
+Doctor
+
+johnathanwick3422@gmail.com 
+abc@123
+
+nurse
+
+johnathanwick3422@gmail.com 
+abc@123
+
+admin
+
+testmailid3422@gmail.com 
+abc@123
